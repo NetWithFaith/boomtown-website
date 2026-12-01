@@ -12,9 +12,9 @@
 
 		<!-- Experience photograph -->
 		<figure class="relative">
-			<div class="aspect-[5/4] overflow-hidden sm:aspect-[4/3]">
+			<div class="aspect-5/4 overflow-hidden sm:aspect-4/3">
 				<Photo
-					src="/images/experience-terrace.jpg"
+					src="/images/boomtown-outdoor-seating.jpg"
 					alt="Outdoor seating with wooden chairs and tables under thatched shelters."
 					class="object-center"
 				/>

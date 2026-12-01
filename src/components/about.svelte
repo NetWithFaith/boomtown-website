@@ -15,7 +15,7 @@
 		<figure class="relative mx-auto w-full max-w-lg lg:mx-0">
 			<div class="relative aspect-4/5 overflow-hidden">
 				<Photo
-					src="/images/warm-feeling.png"
+					src="/images/Cozy-Restaurant-Feast-with-Friends.jpg"
 					alt="A warm family meal in golden evening light."
 					class="object-center"
 				/>
