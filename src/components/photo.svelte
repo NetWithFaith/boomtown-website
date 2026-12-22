@@ -1,6 +1,12 @@
 
 <script>
-	let { src = '', alt, class: className = '', priority = false } = $props();
+	let {
+		src = '',
+		alt,
+		class: className = '',
+		priority = false,
+		fit = 'cover'
+	} = $props();
 </script>
 
 {#if src}
@@ -8,7 +14,7 @@
 		{src}
 		{alt}
 		loading={priority ? 'eager' : 'lazy'}
-		class="h-full w-full object-cover {className}"
+		class="h-full w-full {fit === 'contain' ? 'object-contain' : 'object-cover'} {className}"
 	/>
 {:else}
 	<div

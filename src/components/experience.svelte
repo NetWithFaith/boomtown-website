@@ -15,7 +15,7 @@
 			<div class="aspect-5/4 overflow-hidden sm:aspect-4/3">
 				<Photo
 					src="/images/boomtown-outdoor-seating.jpg"
-					alt="Outdoor seating with wooden chairs and tables under thatched shelters."
+					alt="Outdoor seating with wooden chairs and tables."
 					class="object-center"
 				/>
 			</div>

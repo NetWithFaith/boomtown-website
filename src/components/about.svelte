@@ -17,7 +17,7 @@
 				<Photo
 					src="/images/Cozy-Restaurant-Feast-with-Friends.jpg"
 					alt="A warm family meal in golden evening light."
-					class="object-center"
+					class="object-center" 
 				/>
 			</div>
 
